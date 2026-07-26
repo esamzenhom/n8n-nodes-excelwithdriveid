@@ -1,0 +1,1 @@
+{"version":3,"file":"deleteWorksheet.operation.d.ts","sourceRoot":"","sources":["../../../../nodes/v2/actions/worksheet/deleteWorksheet.operation.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,kBAAkB,EAAE,iBAAiB,EAAmB,MAAM,cAAc,CAAC;AAgB3F,eAAO,MAAM,WAAW,KAAmD,CAAC;AAE5E,wBAAsB,OAAO,CAC5B,IAAI,EAAE,iBAAiB,EACvB,KAAK,EAAE,kBAAkB,EAAE,GACzB,OAAO,CAAC,kBAAkB,EAAE,CAAC,CA6C/B"}

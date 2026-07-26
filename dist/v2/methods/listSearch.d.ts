@@ -1,0 +1,6 @@
+import type { ILoadOptionsFunctions, INodeListSearchResult } from 'n8n-workflow';
+export declare function searchWorkbooks(this: ILoadOptionsFunctions, filter?: string, paginationToken?: string): Promise<INodeListSearchResult>;
+export declare function getWorksheetsList(this: ILoadOptionsFunctions): Promise<INodeListSearchResult>;
+export declare function getWorksheetTables(this: ILoadOptionsFunctions): Promise<INodeListSearchResult>;
+export declare function getDrivesList(this: ILoadOptionsFunctions): Promise<INodeListSearchResult>;
+//# sourceMappingURL=listSearch.d.ts.map
